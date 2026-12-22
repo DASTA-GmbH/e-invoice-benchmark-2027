@@ -1,6 +1,8 @@
 # DASTA E-Invoice Benchmark 2027
 
-[Deutsch](README.de.md) · [Download the fixtures and measurements](https://huggingface.co/datasets/Dasta-GmbH/e-invoice-benchmark-2027) · [Worked example](https://www.dasta-gmbh.de/en/insights/e-invoice-benchmark-2027/)
+**Python distribution** · `dasta-invoice-benchmark` for Python 3.10 or later. [Source files and examples](https://github.com/DASTA-GmbH/e-invoice-benchmark-2027) · [Tested GitHub release](https://github.com/DASTA-GmbH/e-invoice-benchmark-2027/releases/tag/v0.1.0). Run the repository commands below from a checkout.
+
+[Deutsch](https://github.com/DASTA-GmbH/e-invoice-benchmark-2027/blob/main/README.de.md) · [Download the fixtures and measurements](https://huggingface.co/datasets/Dasta-GmbH/e-invoice-benchmark-2027) · [Worked example](https://www.dasta-gmbh.de/en/insights/e-invoice-benchmark-2027/)
 
 **Can an invoice for the agreed amount still bill eight units too many?** In case `E27-219` both the purchase order and the invoice show EUR 97.45 net. Order line 20 is for 31 sealing rings. The warehouse recorded two deliveries of 15 and 16 and a return of eight. The invoice bills 31. The matching rule allows at most 23. In the paired control `E27-106` the supplier bills 23 and the invoice is EUR 82.29. Checking for equal totals alone misses the first discrepancy and flags the control.
 
@@ -107,4 +109,4 @@ All 360 invoices passed this structural check using lxml 6.0.2 and the UBL 2.1 s
 
 DASTA designed the cases, rules and reference implementation together. This is a regression test with public answers and repeated baskets. The frequencies and perfect reference agreement say nothing about error rates on real invoices. There is no hidden test set. Only net values, integral quantities and single discrepancies are exercised. No tax calculation, business profile, legal compliance, authenticity or payment approval is assessed. Never book these synthetic records. “2027” names the edition.
 
-Code © 2026 DASTA GmbH, [Apache-2.0](LICENSE). Original synthetic inputs, labels and results © 2026 DASTA GmbH, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Please credit DASTA GmbH, [E-Invoice Benchmark 2027, v0.1.0](https://huggingface.co/datasets/Dasta-GmbH/e-invoice-benchmark-2027), CC BY 4.0. Identify any changes.
+Code © 2026 DASTA GmbH, [Apache-2.0](https://github.com/DASTA-GmbH/e-invoice-benchmark-2027/blob/main/LICENSE). Original synthetic inputs, labels and results © 2026 DASTA GmbH, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Please credit DASTA GmbH, [E-Invoice Benchmark 2027, v0.1.0](https://huggingface.co/datasets/Dasta-GmbH/e-invoice-benchmark-2027), CC BY 4.0. Identify any changes.
