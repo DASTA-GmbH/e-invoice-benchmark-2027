@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dasta-invoice-benchmark"
+version = "0.1.0"
+description = "Generate and score synthetic three-way matching cases for UBL invoices, orders and goods receipts"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "DASTA GmbH"}]
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/DASTA-GmbH/e-invoice-benchmark-2027"
+Dataset = "https://huggingface.co/datasets/Dasta-GmbH/e-invoice-benchmark-2027"
+Guide = "https://www.dasta-gmbh.de/en/insights/e-invoice-benchmark-2027/"
+
+[project.scripts]
+dasta-invoice-benchmark = "dasta_invoice_benchmark.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,3 @@
+include README.de.md
+include tools/check_xsd.py
+include tests/*.py
